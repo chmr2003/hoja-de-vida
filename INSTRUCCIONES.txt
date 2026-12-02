@@ -1,0 +1,1 @@
+Abrir esta carpeta en VS Code. Ejecutar flutter pub get y luego flutter run -d chrome. Para comprobar vista móvil: F12 y Ctrl+Shift+M.
